@@ -1,4 +1,7 @@
 propertyId,reviewId,reviewedAt,score,sentiment,title,liked,disliked,issues,praise,checkIn,checkOut,nights,roomName,travellerType,guestName,guestCountry,language,hotelReply,helpfulVotes
+central-sydney,6323794154fc7f6b,2026-12-02T08:41:32.000Z,8,positive,,,,,,2026-11-27,2026-11-29,2,Female Only Pod 6 Beds Room - Ensuite,Solo traveller,Sayuri,New Zealand,ja,,0
+central-sydney,3e5e113abcfb34f1,2026-12-02T05:41:27.000Z,10,positive,It was ok,"It is only pasta, no coffee, tea","Chairs are damaged, only few chairs are there.",room,food,2026-11-20,2026-11-21,1,Female Only Pod 6 Beds Room - Ensuite,Solo traveller,Archana,India,xu,,0
+darling-harbour,e86da0793cd6e7f1,2026-12-01T21:50:11.000Z,6,neutral,,,,,,2026-11-26,2026-11-28,2,Mixed POD - 4 Person Bedroom (Shared Bathroom),Solo traveller,Topham,Australia,en,,0
 darling-harbour,d7913dee2d981934,2026-12-01T04:08:30.000Z,6,neutral,,,,,,2026-10-24,2026-10-26,2,Mixed POD - 6 Person Bedroom (Shared Bathroom),Solo traveller,Mataihau,Australia,en,,0
 olympic-paddington,cf6adf175243f5ee,2026-12-01T00:14:23.000Z,3,negative,,,"No towels
 Cockroaches
@@ -16,7 +19,7 @@ olympic-paddington,f6cfde318e6eb1f9,2026-11-29T05:12:38.000Z,6,neutral,,,"You ca
 central-sydney,43d9ae31310c9fac,2026-11-29T05:00:26.000Z,9,positive,It suited me for one night,"It was close to Central
  The free meal was delicious.
 Check in was good as it involved a human.
-My requests were attended to quickly",,,check-in|food|location,2026-11-25,2026-11-26,1,Mixed Pod Twin with Ensuite Bathroom,Solo traveller,Forbes,Australia,en,,0
+My requests were attended to quickly",,,check-in|food|location,2026-11-25,2026-11-26,1,Mixed Pod Twin with Ensuite Bathroom,Solo traveller,Forbes,Australia,en,,1
 olympic-paddington,ef5fca32cca78430,2026-11-28T09:58:31.000Z,3,negative,,,,,,2026-11-24,2026-11-25,1,Superior Double Room (Ensuite),Couple,Yvonne,Germany,de,,0
 darling-harbour,96c5cae0776a12ac,2026-11-28T04:16:11.000Z,7,neutral,We initially thought we had our own bathroom and toilet this was not to be.,Location,The air conditioning in the room was so noisy sounded like someone had a breathing mask,noise|facilities,location,2026-10-29,2026-11-02,4,Private Room for 4 People (Shared Bathroom),Group,Sollitt,New Zealand,en,,0
 darling-harbour,c1ec79f88029bd79,2026-11-27T10:45:38.000Z,10,positive,So far so good,Everything,Nothing so far,,,2026-11-27,2026-11-28,1,Private Room for 4 People (Shared Bathroom),Couple,Dulume,Papua New Guinea,en,Thank you for the wonderful rating! We're delighted to hear that you're enjoying your stay. We appreciate your kind feedback and look forward to welcoming you again!,0
