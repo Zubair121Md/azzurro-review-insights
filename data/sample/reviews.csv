@@ -1,4 +1,8 @@
 propertyId,reviewId,reviewedAt,score,sentiment,title,liked,disliked,issues,praise,checkIn,checkOut,nights,roomName,travellerType,guestName,guestCountry,language,hotelReply,helpfulVotes
+olympic-paddington,e2fac4aa89e6aad1,2026-12-02T23:19:06.000Z,5,negative,Very average.,"Location, bed was comfy","Horrible service. Greeted by a video call and 2 people left as we arrived and said it had been a horrible choice. Bathrooms mouldy, hole on the roof. pictures have been airbrushed to reality.",cleanliness|check-in|staff|facilities,location|room,2026-11-28,2026-11-29,1,Superior Double Room with Private External Bathroom,Couple,Archie,Australia,en,,0
+olympic-paddington,1760a9ce3dff88af,2026-12-02T23:08:39.000Z,1,negative,,"Horrible service
+Horrible cleanliness
+Horrible stay",Everything,,cleanliness|staff,2026-12-01,2026-12-03,2,Standard Double Room with Private External Bathroom,Group,Roxy,Australia,en,,0
 central-sydney,6323794154fc7f6b,2026-12-02T08:41:32.000Z,8,positive,,,,,,2026-11-27,2026-11-29,2,Female Only Pod 6 Beds Room - Ensuite,Solo traveller,Sayuri,New Zealand,ja,,0
 central-sydney,3e5e113abcfb34f1,2026-12-02T05:41:27.000Z,10,positive,It was ok,"It is only pasta, no coffee, tea","Chairs are damaged, only few chairs are there.",room,food,2026-11-20,2026-11-21,1,Female Only Pod 6 Beds Room - Ensuite,Solo traveller,Archana,India,xu,,0
 darling-harbour,e86da0793cd6e7f1,2026-12-01T21:50:11.000Z,6,neutral,,,,,,2026-11-26,2026-11-28,2,Mixed POD - 4 Person Bedroom (Shared Bathroom),Solo traveller,Topham,Australia,en,,0
