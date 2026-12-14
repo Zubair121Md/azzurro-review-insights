@@ -1,4 +1,15 @@
 propertyId,reviewId,reviewedAt,score,sentiment,title,liked,disliked,issues,praise,checkIn,checkOut,nights,roomName,travellerType,guestName,guestCountry,language,hotelReply,helpfulVotes
+central-sydney,70e49de168858558,2026-12-14T02:52:03.000Z,4,negative,Il y a mieux pour le meme prix,"Chambre silencieuse
+L'emplacement
+Personnel a distance adorable","Seulement 3 toilettes qui fait aussi salle de bain pour tout le monde.
+Toilette plutôt propre et salle.
+Les lits quand tu bouges ça fait du bruit.
+C'est ok pour faire 1 ou 2 nuit pas plus.",cleanliness|noise|facilities|room,staff|location,2026-11-11,2026-11-18,7,Mixed Pod 8 Beds Room with Shared Bathroom - Large Room,Solo traveller,Grégory,Australia,fr,,0
+darling-harbour,25455e999f8c48af,2026-12-13T18:57:14.000Z,10,positive,"Lovely place to reload, rewind and chill.","Price point, comfort",Nothing,,value,2026-11-28,2026-11-29,1,Mixed POD - 6 Person Bedroom (Shared Bathroom),Solo traveller,Sharon,Australia,en,,0
+olympic-paddington,5726d7ab37256d4e,2026-12-13T12:08:30.000Z,3,negative,,,0 I didn't like the robot at the front desk taking away Australian jobs they were rather rude,staff,,2026-11-16,2026-11-17,1,Superior Double Room (Ensuite),Couple,Eamonn,Australia,en,,0
+central-sydney,483e2caf4a2494bb,2026-12-13T11:17:22.000Z,7,neutral,,Was great location and good value,"Shower mouldy needed a good clean
+Pillows were terrible flat as a pancake",cleanliness|facilities|room,location|value,2026-12-12,2026-12-13,1,Private Room Ensuite for 4 People,Group,Kamantha,Australia,en,,0
+darling-harbour,adaa73b2521ac884,2026-12-13T10:27:32.000Z,10,positive,Azzurro pod hotel is a nice place in a very good location and with a an outstanding customer service representative,Location and above all the customer service was top especially when John Paul is on shift. This is the very customer service representative whom always make sure you are well settle and on time and also make sure you feel comfortable.,I like everything about the property.. More especially the food and also the environment. Close to the city center and to more night life centers,food|location,staff|location|room,2026-12-10,2026-12-11,1,Mixed POD - 8 Person Bedroom (Private Bathroom),Solo traveller,Yongai,Australia,en,,0
 central-sydney,5cde0f007e3eb5df,2026-12-13T02:25:46.000Z,5,negative,,,,,,2026-11-14,2026-11-15,1,Mixed Pod 8 Beds Room with Shared Bathroom - Large Room,Solo traveller,Kathie,Australia,en,,0
 olympic-paddington,dc367612d081aca2,2026-12-12T23:03:12.000Z,8,positive,Found the Olympic Hotel was just what I needed to stay for a night,Great location,No bathroom,facilities,location,2026-12-12,2026-12-13,1,Standard Double Room with Private External Bathroom,Solo traveller,Aaron,Australia,en,,0
 potts-point,1558d6d6f223da8e,2026-12-12T20:08:40.000Z,5,negative,,,,,,2026-11-15,2026-11-16,1,Female only Podroom - 6 people Bedroom,Solo traveller,Gloria,Peru,en,,0
