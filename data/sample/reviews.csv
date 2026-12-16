@@ -1,4 +1,6 @@
 propertyId,reviewId,reviewedAt,score,sentiment,title,liked,disliked,issues,praise,checkIn,checkOut,nights,roomName,travellerType,guestName,guestCountry,language,hotelReply,helpfulVotes
+central-sydney,164ceed33b3bc3e7,2026-12-16T07:12:59.000Z,7,neutral,,,,,,2026-11-19,2026-11-20,1,Mixed Pod 6 Beds Room with Shared Bathroom,Solo traveller,Yolanda,Australia,en,,0
+darling-harbour,83b197c99a71fe66,2026-12-16T01:53:05.000Z,8,positive,,,,,,2026-12-06,2026-12-09,3,Private Room for 4 People (Private Bathroom),Group,Valencia,Indonesia,en,,0
 darling-harbour,8d5e1e326170057e,2026-12-15T03:10:32.000Z,1,negative,,,"My wife and I turned up wanting to stay in same room, but they made us wait for 1 hour in total and went back to ask and he said we are still trying to organize a room. After 1.5 hours, my wife and I just left. Very very very poor service. And I didn’t even receive a call or any money back.
 
 I’m not happy at all, I would never book there ever again or recommend it to anyone, and don’t think I’ll be booking through booking . Com again. Very disappointing",staff|value,,2026-12-11,2026-12-12,1,Female POD - Large Room (Private Bathroom),Couple,Craige,Australia,en,,0
