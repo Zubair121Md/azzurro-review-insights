@@ -1,4 +1,24 @@
 propertyId,reviewId,reviewedAt,score,sentiment,title,liked,disliked,issues,praise,checkIn,checkOut,nights,roomName,travellerType,guestName,guestCountry,language,hotelReply,helpfulVotes
+olympic-paddington,07227557a931a85d,2026-12-18T04:15:58.000Z,7,neutral,,Close to stadium,"Door coding , even the toilet but did find it clean",cleanliness|facilities,location,2026-12-08,2026-12-09,1,Standard Double Room with Private External Bathroom,Couple,Jason,Australia,en,,0
+darling-harbour,a914199cae550038,2026-12-18T01:31:13.000Z,7,neutral,A good enough place to stay if on a very low budget but not write home about,"I liked how I was given a bottom bunk and was lucky to be in a room to myself. The power points were good and it was good having a light in the bunk.
+
+The reception staff were very helpful, especially John Paul, and I knew exactly what I could do to make my stay work along with good humour too.
+
+I really appreciated the evening meals, which were simple and tasty.  The staff who cooked them are really nice too, and do a good job of cleaning up.
+
+It was good how it was cleaned in the morning.","The room was small and quite cramped with the black curtains making it moreso. The bathroom in the room has no hand dryer. It would be nice if it had a bodywash dispenser in the shower.
+
+It would be good to know or be told to bring your own towel and soap or that charged for these.
+
+At the start there were no mugs or tea towels in the kitchen or cleanup area, but then there were some on the day after I mentioned it to an Italian guy who was keen to tell me the rules (and may work there part time?)
+
+Ironically, when expected to do things to clean up and dry up, there were no sponges or tea towels to dry dishes with in the areas where expected to do it. It seemed counterintuitive.
+
+There were a few over-friendly guests asking me too many questions about me and my travels that made me feel uncomfortable as well as telling me about the problems in their life when all I wanted was peace and quiet because of what I am going through in my life. There needs to be a counsellor of some sort, or maybe get Centrelink or NDIS involved?
+
+Some of the tables need to levelled up and chairs are rickety or too low.
+
+A separate sheltered area in the courtyard could be good, because the only seating and living space is in the dining room.",cleanliness|noise|facilities|food|location|room|value,cleanliness|staff|facilities|food|room,2026-12-15,2026-12-18,3,Mixed POD - 8 Person Bedroom (Private Bathroom),Solo traveller,M,Australia,en,,0
 olympic-paddington,f3abfce41529a7e2,2026-12-17T22:23:41.000Z,9,positive,Good stay but they were doing maintenance in the building,Aircon and bathroom,No clean towels for day two had to ask,cleanliness|facilities,facilities,2026-12-12,2026-12-14,2,Standard Double Room with Private External Bathroom,Couple,Kearna,Australia,en,,0
 central-sydney,2779ec00a41e2838,2026-12-17T14:22:51.000Z,3,negative,,,,,,2026-12-12,2026-12-14,2,Mixed Pod 8 Beds Room with Shared Bathroom - Large Room,Solo traveller,Charif,United Kingdom,en,,0
 olympic-paddington,16349f401f55b16b,2026-12-17T09:44:40.000Z,6,neutral,,,,,,2026-12-11,2026-12-14,3,Standard Double Room with Private External Bathroom,Solo traveller,Sabrina,Australia,en,,0
